@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794277355786,
+      "tag": "0000_brave_blob",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794455989923,
+      "tag": "0001_wild_psylocke",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794734107023,
+      "tag": "0002_steady_sharon_carter",
+      "breakpoints": true
+    }
+  ]
+}
